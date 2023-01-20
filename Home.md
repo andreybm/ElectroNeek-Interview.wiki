@@ -1,1 +1,1 @@
-Welcome to the ElectroNeek-Interview wiki!
+This framework works with Typescript, Playwright, Eslint, Prettier and Husky. You can use it on Visual Studio code and start creating your own tests. Open the Extensions tab into VS Code and find the extensions, install them. You need to install npm first. 
